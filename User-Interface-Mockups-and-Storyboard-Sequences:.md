@@ -1,0 +1,1 @@
+![Figma User Interface Mockup 10/16/26](<img width="1400" height="932" alt="image" src="https://github.com/user-attachments/assets/8335afa0-b05a-4118-9ac4-6f755a1dd2ea" />)
