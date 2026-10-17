@@ -1,3 +1,14 @@
+## User
+
+| Responsibilities | Collaborators |
+|---|---|
+| Know Device ID, name, email | |
+| Know system role | Entrant, Admin, CampsiteOwner |
+| Know uploaded images | Image |
+| Know its own messages | Message |
+| Know notification preference | NotificationSystem |
+| Update or delete profile | Campsite |
+
 ## Campsite
 
 | Responsibilities | Collaborators |
