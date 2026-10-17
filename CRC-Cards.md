@@ -7,7 +7,7 @@
 | Know uploaded images | Image |
 | Know its own messages | Message |
 | Know notification preference | NotificationSystem |
-| Update or delete profile | Campsite |
+| Update or delete profile | Profile |
 
 ## Campsite
 
