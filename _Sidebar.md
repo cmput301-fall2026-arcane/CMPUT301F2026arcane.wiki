@@ -2,8 +2,8 @@
 [[Home]]
 
 ### Deliverables
-[[CRC Cards]]\
-[[User Interface Mockups and Storyboard Sequences:]]
+- [[CRC Cards]]
+- [[User Interface Mockups and Storyboard Sequences:]]
 
 ### Meetings
 1. [[October 6, 2026]]
