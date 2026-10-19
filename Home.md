@@ -11,5 +11,5 @@ Welcome to the [name tbd]  wiki!
 | smallamp | SaiRCM          |
 
 # Meetings
-[](October 6, 2026)
-[](October 13, 2026)
+1. [October 6, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-6,-2026-Meeting-Minutes)
+2. [October 13, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-13,-2026-Meeting-Minutes)
