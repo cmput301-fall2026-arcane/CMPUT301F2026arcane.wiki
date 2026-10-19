@@ -4,7 +4,7 @@
 - [x] Victoria
 - [x] Sai
 - [x] Colby
-- [x] Rudra
+- [ ] Rudra
 
 # Content
 - Discussed Project description
