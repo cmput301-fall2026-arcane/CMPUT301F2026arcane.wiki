@@ -14,6 +14,7 @@ Welcome to the [name tbd]  wiki!
 * [Product Backlogs](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-Product-Backlog)
 * [User Interface Mockups and Storyboard Sequences](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-User-Interface-Mockups-and-Storyboard-Sequences)
 * [Object-Oriented Analysis](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-CRC-Cards)
+* [Glossary](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Glossary)
 
 # Meetings
 1. [October 6, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-6,-2026-Meeting-Minutes)
