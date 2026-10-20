@@ -6,5 +6,5 @@
 - [[User Interface Mockups and Storyboard Sequences:]]
 
 ### Meetings
-1. [[October 6, 2026 Meeting Minutes]]
-2. [[October 13, 2026 Meeting Minutes]]
+1. [[Meeting Minutes 1 - October 6, 2026]]
+2. [[Meeting Minutes 2 - October 13, 2026]]
