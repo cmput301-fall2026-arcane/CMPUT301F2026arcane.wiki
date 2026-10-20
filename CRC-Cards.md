@@ -19,3 +19,200 @@
 | Associate active lotteries with the campsite | CampsiteLottery |
 | Keep track of reservations for the campsite | Reservation |
 | Store the campsite's promotional image and map location | CampsiteOwner |
+
+## CampsiteAvailability
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Know available dates and booking periods for a campsite | Campsite, CampsiteOwner |
+| Track dates that are already reserved or unavailable | Reservation |
+| Check whether requested dates are available | Campsite, Reservation |
+| Update availability when reservations are confirmed, cancelled, or rejected | Reservation |
+| Provide availability information for browsing and booking | CampsiteListPage, CampsiteBookingPage |
+
+## CampsiteBookingPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Show available campsites and dates to entrants selected by a lottery | CampsiteLottery, CampsiteAvailability |
+| Allow entrants to select a campsite, dates, and number of guests | Entrant, Campsite, Reservation |
+| Display reservation details before confirmation | Reservation, Campsite |
+| Require acknowledgement of campsite rules and cancellation policy | Campsite, Reservation |
+| Allow entrants to confirm or decline a lottery reservation opportunity | Reservation, CampsiteWaitlist, CampsiteLottery |
+| Display reservation confirmation and CSV download option | Reservation |
+
+## CampsiteLotteryPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display lottery details, registration period, booking period, and status | CampsiteLottery |
+| Allow owners to create or update lotteries for one or more campsites | CampsiteOwner, CampsiteLottery, Campsite |
+| Allow owners to set winner count and optional waitlist capacity | CampsiteLottery, CampsiteWaitlist |
+| Show owners the entrants on a lottery waitlist | CampsiteWaitlist, Entrant |
+| Allow entrants to join or leave an open lottery waitlist | Entrant, CampsiteWaitlist |
+| Display lottery results after winners are automatically selected | CampsiteLottery |
+
+## CampsiteNotificationPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allow campsite owners to compose a notification for lottery waitlist members | CampsiteOwner, CampsiteWaitlist |
+| Send notifications to entrants on the selected waitlist | NotificationSystem, CampsiteWaitlist |
+| Display the owner's previously sent notifications | NotificationsLog, Notification |
+
+## EditCampsitePage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allow owners to create or update a campsite listing | CampsiteOwner, Campsite |
+| Collect campsite name, amenities, capacity, price, tags, and rules | Campsite |
+| Set or update campsite availability | CampsiteAvailability |
+| Upload or replace the campsite promotional image | Image |
+| Set the campsite map location | Geolocation |
+| Save campsite details and generate a QR code for a new listing | FirebaseDatabase, QRCode |
+
+## AdminCampsiteListPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display all registered campsites for an admin to browse | Campsite, FirebaseDatabase |
+| Show campsite summary information and associated owners | Campsite, CampsiteOwner |
+| Allow an admin to open a campsite for review | AdminCampsiteDetailsPage |
+| Allow an admin to remove a campsite listing | Admin, Campsite, FirebaseDatabase |
+
+## AdminCampsiteDetailsPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display full campsite details and its owner | Campsite, CampsiteOwner |
+| Display promotional images associated with the campsite | Image |
+| Allow admins to remove inappropriate campsite images | Admin, Image |
+| Allow admins to remove a campsite listing | Admin, Campsite, FirebaseDatabase |
+
+## Payment
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Know the amount associated with a campsite reservation | Reservation, Campsite |
+| Know payment and refund status, if payment processing is implemented | Reservation |
+| Record a refund associated with a rejected paid reservation | Reservation |
+| Store payment or refund records | FirebaseDatabase |
+
+## PaymentPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display the campsite reservation price and booking summary | Campsite, Reservation |
+| Display payment information and status | Payment |
+| Allow entrants to confirm payment if payment processing is implemented | Entrant, Payment |
+| Show refund status when a paid reservation is rejected | Payment, Reservation |
+
+## HomePage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display navigation options based on the user's role | User, Entrant, CampsiteOwner, Admin |
+| Direct entrants to browse campsite listings | CampsiteListPage |
+| Provide access to profile and notifications | ProfilePage, NotificationsPage |
+| Direct campsite owners to manage their listings and lotteries | CampsiteListPage, CampsiteLotteryPage |
+| Direct admins to campsite and user management | AdminCampsiteListPage, AdminUserManagementPage |
+
+## AppPolicyGuidelines
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Know the application's policies and acceptable-use guidelines | |
+| Provide policy information for entrants and campsite owners | User |
+| Provide policy text for display in the app | AppPolicyGuidelinesPage |
+| Provide guidelines relevant to admin moderation | Admin |
+
+## AppPolicyGuidelinesPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display the application's policies and guidelines | AppPolicyGuidelines |
+| Allow entrants and other users to view policy information | User |
+| Provide access to policies from the user's profile | ProfilePage |
+
+## Notification
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Know the recipient, content, and time of a notification | User |
+| Know the type of notification, such as lottery result or reservation update | CampsiteLottery, Reservation |
+| Know whether a notification has been sent or read | NotificationSystem |
+| Provide notification details for history and logs | NotificationsLog |
+
+## NotificationSystem
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Generate notifications for lottery winners and non-winners | CampsiteLottery, Notification |
+| Send reservation confirmation, cancellation, and rejection notifications | Reservation, Notification |
+| Send notifications from campsite owners to lottery waitlist entrants | CampsiteOwner, CampsiteWaitlist, Notification |
+| Respect users' notification preferences | User |
+| Record notifications for later review | NotificationsLog, FirebaseDatabase |
+
+## NotificationsLog
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keep records of notifications sent through the app | Notification |
+| Provide campsite owners with their sent-notification history | CampsiteOwner, CampsiteNotificationPage |
+| Provide admins with a log of all notifications | Admin, AdminUserManagementPage |
+| Retrieve stored notification records | FirebaseDatabase |
+
+## NotificationsPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display notifications received by the current user | User, Notification |
+| Allow users to view notification details and mark notifications as read | Notification |
+| Open related campsite, lottery, or reservation information | Campsite, CampsiteLottery, Reservation |
+| Allow users to update their notification preference | User, NotificationSystem |
+
+## Message
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Know the sender, recipient, content, and send time | CampsiteOwner, Entrant |
+| Know the campsite reservation associated with a message | Reservation |
+| Know whether a message has been delivered or read | MessagingSystem |
+| Provide message details for display and admin logs | MessagesPage, MessagesLog |
+
+## MessagingSystem
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Allow campsite owners to send messages to entrants with reservations | CampsiteOwner, Entrant, Reservation |
+| Deliver each message to the intended user | User, Message |
+| Retrieve messages associated with a user or reservation | Message, MessagesPage |
+| Store message history for admin review | MessagesLog, FirebaseDatabase |
+
+## MessagesLog
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Keep records of messages between campsite owners and entrants | Message |
+| Provide admins with a log of messages | Admin, AdminUserManagementPage |
+| Retrieve stored message records | FirebaseDatabase |
+
+## MessagesPage
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Display messages associated with a user's campsite reservation | Message, Reservation |
+| Allow campsite owners to compose and send messages to entrants | CampsiteOwner, MessagingSystem |
+| Allow entrants to view messages received from campsite owners | Entrant, MessagingSystem |
+| Display message history for the relevant reservation | MessagingSystem, Message |
+
+## FirebaseDatabase
+
+| Responsibilities | Collaborators |
+| --- | --- |
+| Store and retrieve user profiles and roles | User, Entrant, CampsiteOwner, Admin |
+| Store campsite listings, availability, images, and locations | Campsite, CampsiteAvailability, Image, Geolocation |
+| Store campsite lotteries and their waitlists | CampsiteLottery, CampsiteWaitlist |
+| Store reservations and their current status | Reservation |
+| Store notifications and message history | NotificationsLog, MessagesLog |
+| Store payment and refund records if payment processing is implemented | Payment |
