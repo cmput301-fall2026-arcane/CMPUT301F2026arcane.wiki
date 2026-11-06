@@ -12,7 +12,7 @@ Storyboards for Arcane Camping App (from above Application Pages)
 
 ***
 
-<img width="9000" height="2500" alt="Group 253" src="https://github.com/user-attachments/assets/5cfa60cd-ceb5-4fc7-81b7-51181c326adb" />
+<img width="9000" height="9000" alt="Group 253" src="https://github.com/user-attachments/assets/5cfa60cd-ceb5-4fc7-81b7-51181c326adb" />
 <img width="1920" height="2500" alt="Group 256" src="https://github.com/user-attachments/assets/d53e8045-5cde-4497-8bbd-db00bc26ff2e" />
 <img width="1920" height="2500" alt="Group 257" src="https://github.com/user-attachments/assets/07e77222-daec-49c4-aa75-0b7df7ce104b" />
 <img width="1920" height="2500" alt="Group 255" src="https://github.com/user-attachments/assets/119e860f-e157-4f65-ad06-ef7b62f418d7" />
