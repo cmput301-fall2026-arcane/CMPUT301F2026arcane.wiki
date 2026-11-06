@@ -24,3 +24,8 @@ Welcome to the [name tbd]  wiki!
 # Meetings
 1. [October 6, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-6,-2026-Meeting-Minutes)
 2. [October 13, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-13,-2026-Meeting-Minutes)
+3. [October 20, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-20,-2026-Meeting-Minutes)
+4. [October 27, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-27,-2026-Meeting-Minutes)
+5. [November 3, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/November-3,-2026-Meeting-Minutes)
+
+
