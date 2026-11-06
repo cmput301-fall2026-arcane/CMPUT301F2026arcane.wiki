@@ -1,0 +1,41 @@
+# Attendance
+- [x] Clarence
+- [x] Nathan
+- [x] Victoria
+- [x] Sai
+- [x] Colby
+- [x] Rudra
+
+# Content
+- Project Part 3 Specs
+    - Deliverables: 
+    - Addressing feedback from part 2.
+        - Shouldn’t really have to update the CRC just update the UML
+    - Coding
+        - Source code will be tracked for readability and following good practices
+        - Having good coding conventions (naming tests, classes and methods; folder structure; db structure)
+        - Need to finish 30 user stories for project part 3 form project part 2
+        - Everything code related needs to be in the main branch.
+        - Create a release with an apk
+        - Commenting and Kdocs should work properly for classes and methods
+        - Wiki needs to contain everything not related to the Code, UML, meeting minutes, other documentation
+    - Test Cases
+        - At least 1 UI test case PER user story (many overlap and can be combined with comments) ~30 test cases are expected
+        - Recommended to use GitHub actions for test cases. SET THIS UP EARLY
+        - Allows pushed changes to be tested again before being pulled to the main branch
+    - OOP Design and Documentation
+        - Ideally before we start coding
+        - Notes in the UML Diagram are required
+    - Product Backlog
+        - Update new requirements
+        - Change their level and move them according to the where they are by the END of project part 3
+    - UI Mockups + Storyboard Sequence
+        - Update the figma and regenerate
+        - MAKE NEW SECTIONS IN THE WIKI
+        - 1. New UI 2. UML 3. Meeting minutes
+    - Sprint Planning (Meeting Minutes): {PDF, PNG, MD, TXT}
+        - Who has done what, who is doing (assigned to) what, big decisions that have been made
+    - Demonstration (probably will go first so that Rudra can participate)
+        - Week AFTER the deadline Nov. 13. 2026
+        - Code can be updated after hand-in for the demonstration
+        - Everyone is expected to be there
