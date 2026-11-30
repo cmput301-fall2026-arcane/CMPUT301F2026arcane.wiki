@@ -28,7 +28,7 @@ Email TA regarding the WOW factor we have chosen
      - Product backlog have them fixed to what each person did
      - Multiple assignees work
 
-Assignments:
+Assignments: \
 Clarence - Messages and Notifications \
 Rudra - WOW! Factor and Reviews/Ratings \
 Nathan - Campsite, lottery and reservation creation and functionality \
