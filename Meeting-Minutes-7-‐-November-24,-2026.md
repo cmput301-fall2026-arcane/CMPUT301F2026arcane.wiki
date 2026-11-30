@@ -21,6 +21,8 @@ Bugs:
 - Fix the ability to leave lotteries
 - Distinguish between “active” and “inactive” lotteries
 - Add ability to view campsite details
+
+TODO:
 - Check in discussion form, whether admins need a completely separate view for different roles.
 - Make Meeting minutes public
 - Generate KDocs
