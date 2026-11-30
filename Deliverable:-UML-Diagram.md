@@ -1,1 +1,1 @@
-<img width="6700" alt="arcane UML - v3" src="https://github.com/user-attachments/assets/0c30c599-9ab8-432f-b150-b8eed0f4904c" />
+<img width="5500" alt="arcane UML - v2 (2)" src="https://github.com/user-attachments/assets/627e0a96-f9c3-4bb7-b2a1-3a754f518d12" />
