@@ -1,3 +1,11 @@
+# Attendance
+- [x] Clarence
+- [x] Nathan
+- [x] Victoria
+- [x] Sai
+- [x] Colby
+- [x] Rudra
+
 Email Dr.Hindle regarding the presentation being earlier \
 Email TA regarding the WOW factor we have chosen
 
