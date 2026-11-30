@@ -22,10 +22,11 @@ Welcome to the [name tbd]  wiki!
 * [UML Diagram](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-UML-Diagram)
 
 # Meetings
-1. [October 6, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-6,-2026-Meeting-Minutes)
-2. [October 13, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-13,-2026-Meeting-Minutes)
-3. [October 20, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-20,-2026-Meeting-Minutes)
-4. [October 27, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/October-27,-2026-Meeting-Minutes)
-5. [November 3, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/November-3,-2026-Meeting-Minutes)
-
+1. [October 6, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-1-%E2%80%90-October-6,-2026)
+2. [October 13, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-2-%E2%80%90-October-13,-2026)
+3. [October 20, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-3-%E2%80%90-October-20,-2026)
+4. [October 27, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-4-%E2%80%90-October-27,-2026)
+5. [November 3, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-5-%E2%80%90-November-3,-2026)
+6. [November 17, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-6-%E2%80%90-November-17,-2026)
+7. [November 24, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-7-%E2%80%90-November-24,-2026)
 
