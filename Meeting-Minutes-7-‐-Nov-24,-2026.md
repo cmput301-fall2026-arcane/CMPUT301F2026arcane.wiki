@@ -6,6 +6,7 @@
 - [x] Colby
 - [x] Rudra
 
+# Content
 Email Dr.Hindle regarding the presentation being earlier \
 Email TA regarding the WOW factor we have chosen
 
