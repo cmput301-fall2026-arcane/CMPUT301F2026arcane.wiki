@@ -21,6 +21,10 @@ Welcome to the [name tbd]  wiki!
 * [Object-Oriented Design](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-UML-Diagram)
 * [UML Diagram](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-UML-Diagram)
 
+# Project Part 4 Deliverables
+* [User Interface Mockups and Storyboard Sequences](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-User-Interface-Mockups-and-Storyboard-Sequences)
+* [UML Diagram](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Deliverable:-UML-Diagram)
+
 # Meetings
 1. [October 6, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-1-%E2%80%90-October-6,-2026)
 2. [October 13, 2026](https://github.com/cmput301-fall2026-arcane/CMPUT301F2026arcane/wiki/Meeting-Minutes-2-%E2%80%90-October-13,-2026)
