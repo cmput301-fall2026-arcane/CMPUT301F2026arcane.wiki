@@ -7,22 +7,32 @@
 - [x] Rudra
 
 # Content
-- Went over Project Part 3 requirements
-- Add notes to the UML diagram
-- Whether different modes or all buttons in one is up to our implementation
-- Whether an owner can be an entrant is currently in the Q&A
-- Deadline is Friday at 5PM
-    - Pull into Main and create a release BEFORE 5PM
-    - Generate KDocs, once ideally, before deadline
-    - GET TEST CASES STARTED
-        - Multiple user stories in each test case
-        - UI testing
-    - Project Part 3 in wiki
-        - New UI 
-        - New uml
-    - Commits should be small and frequent
-    - DEMOS are on the WEEK AFTER READING WEEK
-    - Bugs can be fixed in the reading week, don’t have bugs during the demo
-    - Demo the user stories YOU completed
-    - Deadline for teammate feedback is Nov 14th
-    - Project Part 4 is due November 30th (less than 3 weeks for ALL user stories to be done)
+Email Dr.Hindle regarding the presentation being earlier \
+Email TA regarding the WOW factor we have chosen
+
+3 minutes for the presentation:
+- show primarily the User, Entrant lottery relationship
+     - Have 2/3 devices one owner and entrant one to open and close the lottery and the other to join and win and such.
+     - Show the WOW! Factor as well (probably accessibility features)
+     - If certain questions aren’t answered properly marks will be deducted
+     - Generally more technical questions regarding specifics of the implementations
+(5min) Setup -> (3min) Demo -> (2min) Q&A
+     - Prepare a video just in case things go wrong
+     - Prefer having a “complete” presentation instead of showing as much as possible
+
+- Have code release done for PP4 deadline
+     - Generate KDocs
+     - Class Comments
+     - Have TestCases Setup for EACH user story
+     - Update UML if necessary
+     - New wiki Page for it
+     - Product backlog have them fixed to what each person did
+     - Multiple assignees work
+
+Assignments:
+Clarence - Messages and Notifications \
+Rudra - WOW! Factor and Reviews/Ratings \
+Nathan - Campsite, lottery and reservation creation and functionality \
+Sai - Images and QR Code functionality \
+VIc - Documentation and Admin functionality
+
